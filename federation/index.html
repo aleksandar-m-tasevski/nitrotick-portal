@@ -302,83 +302,62 @@
       </div>
     </section>
 
-    <!-- ================= HIERARCHY & REVOCATION ================= -->
+    <!-- ================= PARTNER ACCESS ================= -->
     <section class="section" aria-labelledby="revoke-title">
       <div class="container split">
         <div>
-          <span class="eyebrow">Hierarchical federations</span>
-          <h2 id="revoke-title">Hierarchical authority and revocation</h2>
-          <p class="lead">Real federations are hierarchies: a group, its divisions and each division's own suppliers or partners. Authority changes while work is still in flight.</p>
+          <span class="eyebrow">Partner governance</span>
+          <h2 id="revoke-title">Control access as relationships change</h2>
+          <p class="lead">Organizations need to manage partner access as business relationships, responsibilities and certifications change.</p>
           <ul class="check-list">
-            <li><strong>Delegated authority stays bounded</strong>A participant can never exceed the authority delegated to it by the organizations above it.</li>
-            <li><strong>Re-verified at execution time</strong>Admission is checked when the step executes, not when a credential was issued.</li>
-            <li><strong>Atomic revocation</strong>When a partner loses authorization or certification, every active grant tied to it is revoked in one operation, with a forensic evidence record.</li>
-            <li><strong>No system-wide shutdown</strong>Traffic from the isolated member stops; healthy peers keep operating and route around it.</li>
+            <li><strong>Policy-controlled access</strong>Define which business operations a partner is authorized to perform.</li>
+            <li><strong>Change management</strong>Update or withdraw authorization when the relationship requires it.</li>
+            <li><strong>Accountability</strong>Retain evidence of access decisions for operational review.</li>
+            <li><strong>Organizational control</strong>Each participant retains responsibility for its own policies and operations.</li>
           </ul>
         </div>
         <figure class="diagram">
-          <svg viewBox="0 0 560 420" role="img" aria-labelledby="tree-title tree-desc">
-            <title id="tree-title">Federation hierarchy with atomic revocation</title>
-            <desc id="tree-desc">A parent organization delegates to two divisions, each with suppliers. One supplier has been revoked; its grants are cut while all other participants continue operating.</desc>
+          <svg viewBox="0 0 560 360" role="img" aria-labelledby="access-title access-desc">
+            <title id="access-title">Policy-controlled partner access</title>
+            <desc id="access-desc">An illustrative access overview shows two authorized partners and one suspended partner. Each organization manages access under its enterprise policies.</desc>
             <g class="svg-text" text-anchor="middle">
-              <g fill="none" stroke-width="2">
-                <path d="M280 78V110H140V146M280 110H420V146" stroke="#2DD4BF"/>
-                <path d="M140 202V234H70V270M140 234H210V270" stroke="#2DD4BF"/>
-                <path d="M420 202V234H490V270" stroke="#2DD4BF"/>
-                <path d="M420 234H350V270" stroke="#F87171" stroke-dasharray="5 6"/>
-              </g>
-              <rect x="190" y="22" width="180" height="56" rx="12" fill="#0B2A25" stroke="#2DD4BF" stroke-width="2"/>
-              <text x="280" y="47" fill="#fff" font-size="15" font-weight="700">Parent group</text>
-              <text x="280" y="66" fill="#5EEAD4" font-size="11">root authority</text>
-
-              <rect x="70" y="146" width="140" height="56" rx="12" fill="#111C2D" stroke="#27405C"/>
-              <text x="140" y="171" fill="#fff" font-size="14" font-weight="700">Division A</text>
-              <text x="140" y="190" fill="#8193A8" font-size="11">delegated scope</text>
-              <rect x="350" y="146" width="140" height="56" rx="12" fill="#111C2D" stroke="#27405C"/>
-              <text x="420" y="171" fill="#fff" font-size="14" font-weight="700">Division B</text>
-              <text x="420" y="190" fill="#8193A8" font-size="11">delegated scope</text>
-
-              <rect x="16" y="270" width="108" height="52" rx="10" fill="#0D1624" stroke="#27405C"/>
-              <text x="70" y="294" fill="#fff" font-size="13" font-weight="700">Supplier 1</text>
-              <text x="70" y="311" fill="#5EEAD4" font-size="11">active</text>
-              <rect x="156" y="270" width="108" height="52" rx="10" fill="#0D1624" stroke="#27405C"/>
-              <text x="210" y="294" fill="#fff" font-size="13" font-weight="700">Supplier 2</text>
-              <text x="210" y="311" fill="#5EEAD4" font-size="11">active</text>
-              <rect x="296" y="270" width="108" height="52" rx="10" fill="#2A1116" stroke="#F87171" stroke-width="2"/>
-              <text x="350" y="294" fill="#fff" font-size="13" font-weight="700">Supplier 3</text>
-              <text x="350" y="311" fill="#F87171" font-size="11" font-weight="700">revoked</text>
-              <rect x="436" y="270" width="108" height="52" rx="10" fill="#0D1624" stroke="#27405C"/>
-              <text x="490" y="294" fill="#fff" font-size="13" font-weight="700">Supplier 4</text>
-              <text x="490" y="311" fill="#5EEAD4" font-size="11">active</text>
-
-              <circle cx="350" cy="250" r="12" fill="#2A1116" stroke="#F87171" stroke-width="2"/>
-              <path d="M345 245l10 10M355 245l-10 10" stroke="#F87171" stroke-width="2.4" stroke-linecap="round"/>
-
-              <rect x="16" y="350" width="528" height="54" rx="12" fill="#0A111D" stroke="#27405C"/>
-              <text x="280" y="373" fill="#E6EDF5" font-size="12.5" font-weight="600">Delegated authority stays within its parent's scope</text>
-              <text x="280" y="392" fill="#8193A8" font-size="11.5">Revocation applies to its grants · evidence recorded · healthy peers unaffected</text>
+              <rect x="30" y="30" width="500" height="64" rx="14" fill="#0B2A25" stroke="#2DD4BF"/>
+              <text x="280" y="58" fill="#fff" font-size="18" font-weight="700">Partner access</text>
+              <text x="280" y="80" fill="#5EEAD4" font-size="13">Managed under enterprise policy</text>
+              <rect x="30" y="126" width="150" height="104" rx="12" fill="#0D1624" stroke="#27405C"/>
+              <text x="105" y="165" fill="#fff" font-size="16" font-weight="700">Partner A</text>
+              <text x="105" y="197" fill="#5EEAD4" font-size="14">Authorized</text>
+              <rect x="205" y="126" width="150" height="104" rx="12" fill="#0D1624" stroke="#27405C"/>
+              <text x="280" y="165" fill="#fff" font-size="16" font-weight="700">Partner B</text>
+              <text x="280" y="197" fill="#5EEAD4" font-size="14">Authorized</text>
+              <rect x="380" y="126" width="150" height="104" rx="12" fill="#2A1116" stroke="#F87171"/>
+              <text x="455" y="165" fill="#fff" font-size="16" font-weight="700">Partner C</text>
+              <text x="455" y="197" fill="#F87171" font-size="14">Suspended</text>
+              <rect x="30" y="266" width="500" height="64" rx="12" fill="#0A111D" stroke="#27405C"/>
+              <text x="280" y="294" fill="#E6EDF5" font-size="15" font-weight="600">Business relationships change</text>
+              <text x="280" y="316" fill="#8193A8" font-size="13">Access decisions remain accountable</text>
             </g>
           </svg>
-          <figcaption>Authority is re-verified at execution time across the whole hierarchy.</figcaption>
+          <figcaption>Illustrative business view of partner authorization.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ================= SIGNALS NOT DATA ================= -->
+    <!-- ================= CONTROLLED SHARING ================= -->
     <section class="section section--alt" aria-labelledby="signals-title">
       <div class="container split split--reverse">
         <div>
-          <span class="eyebrow">Signals, not data</span>
-          <h2 id="signals-title">Share opportunity and authority — not records</h2>
-          <p class="lead">Classic digitalization shares data. Nitrotick Federation shares signals and delegated authority. Data is disclosed progressively — only to a participant with an authorized business reason, and only in the scope the next step needs.</p>
-          <p>That is need-to-know and data minimization by design: every participant stays identified to the owner and to the regulator, every action is evidenced, and personal data stays in its system of record.</p>
+          <span class="eyebrow">Controlled information sharing</span>
+          <h2 id="signals-title">Collaborate under your own data policies</h2>
+          <p class="lead">Work with partners while retaining control over confidential business information. Enterprise policies define what may be shared, with whom and for which business purpose.</p>
+          <p>Nitrotick supports governed collaboration and accountable information exchange across organizational boundaries.</p>
         </div>
-        <ol class="steps">
-          <li><strong>Signal</strong>A partner learns an opportunity exists — the context it needs, without the customer's identity.</li>
-          <li><strong>Acceptance</strong>The partner accepts; Nitrotick verifies capability, availability and routing rules.</li>
-          <li><strong>Authorized interaction</strong>A scoped, time-bound capability unlocks the minimal parameters for the task.</li>
-          <li><strong>Result &amp; proof</strong>The partner returns a result and signed evidence — not a copy of the record.</li>
-        </ol>
+        <ul class="check-list">
+          <li><strong>Confidential collaboration</strong>Support shared business processes without publishing internal records.</li>
+          <li><strong>Purpose-bound sharing</strong>Align partner access with an authorized business purpose.</li>
+          <li><strong>Local responsibility</strong>Keep information governance with the organization responsible for it.</li>
+          <li><strong>Reviewable outcomes</strong>Retain evidence for operational and partner reviews.</li>
+        </ul>
       </div>
     </section>
 

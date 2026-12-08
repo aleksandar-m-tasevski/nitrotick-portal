@@ -23,13 +23,11 @@
   </g>
   <g transform="translate(800 150)" font-family="'Segoe UI','Noto Sans',Arial,sans-serif">
     <rect x="0" y="0" width="320" height="74" rx="14" fill="#0D1624" stroke="#27405C" stroke-width="2"/>
-    <text x="22" y="32" fill="#fff" font-size="20" font-weight="700">v1 · Registered</text><text x="22" y="56" fill="#8FA3BA" font-size="14">content fingerprint recorded</text>
-    <path d="M160 78V106" stroke="#2DD4BF" stroke-width="3" stroke-dasharray="5 5"/>
+    <text x="22" y="32" fill="#fff" font-size="20" font-weight="700">Digital assets</text><text x="22" y="56" fill="#8FA3BA" font-size="14">source code · CAD · AI models</text>
     <rect x="0" y="110" width="320" height="74" rx="14" fill="#0D1624" stroke="#27405C" stroke-width="2"/>
-    <text x="22" y="142" fill="#fff" font-size="20" font-weight="700">v2 · Approved</text><text x="22" y="166" fill="#8FA3BA" font-size="14">linked to v1</text>
-    <path d="M160 188V216" stroke="#2DD4BF" stroke-width="3" stroke-dasharray="5 5"/>
+    <text x="22" y="142" fill="#fff" font-size="20" font-weight="700">Governed changes</text><text x="22" y="166" fill="#8FA3BA" font-size="14">enterprise review and approval</text>
     <rect x="0" y="220" width="320" height="74" rx="14" fill="#0B2027" stroke="#22D3EE" stroke-width="3"/>
-    <text x="22" y="252" fill="#fff" font-size="20" font-weight="700">v3 · Proof issued</text><text x="22" y="276" fill="#5EEAD4" font-size="14">verified · reconstructed</text>
+    <text x="22" y="252" fill="#fff" font-size="20" font-weight="700">Verifiable history</text><text x="22" y="276" fill="#5EEAD4" font-size="14">evidence for due diligence</text>
     <circle cx="282" cy="257" r="20" fill="#137C6D" stroke="#5EEAD4" stroke-width="2"/>
     <path d="M273 257l6 6 12-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
